@@ -226,11 +226,7 @@ per tenant per 60-second sliding window. Configure
 service's expected traffic. Ingress rate limiting is still needed for
 unauthenticated traffic and network-level abuse.
 
-**Readiness label:** the project has local-development configuration, but its
-clean Docker startup and integration suite have not been verified here. It is
-**not deployment-ready or deployment-verified** until the clean-start flow,
-production secret provisioning, ingress/network controls and a target-platform
-deployment have been completed and verified.
+
 
 See [ARCHITECTURE.md](./ARCHITECTURE.md) for tenant isolation, transaction
 boundaries, recovery, and the legacy audit. See [AI_WORKFLOW.md](./AI_WORKFLOW.md)
